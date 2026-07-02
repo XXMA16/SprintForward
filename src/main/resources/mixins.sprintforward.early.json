@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "eu.urzicroft.sprintforward.mixin",
+  "refmap": "mixins.sprintforward.refmap.json",
+  "compatibilityLevel": "JAVA_8",
+  "target": "@env(DEFAULT)",
+  "minVersion": "0.8",
+  "server": [
+    "EnumConnectionState_RegisterPacketsMixin",
+    "EnumConnectionState_RegisterPacketsMixin$Login",
+    "NetHandlerLoginServerMixin",
+    "ConnectionAccessor"
+  ],
+  "mixins": [
+    "NetworkManagerMixin"
+  ]
+}
